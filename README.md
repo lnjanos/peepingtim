@@ -1,12 +1,14 @@
-# Peeping Tim — See who targets you in FFXIV
+# Peeping Tim — See who just targeted you in FFXIV
 
-See which FFXIV players are targeting you or recently had you selected. Right-click a name to send a tell, view an adventurer plate or use /dote.
+Catch a quick peek and act on it. Right-click a recent viewer to send a tell or open their adventurer plate. If they’re still nearby, you can inspect their gear or give them a /dote.
 
-## Catch a quick peek
+## Use the right-click menu
 
-Open `/ptim`. When someone targets your character, their name appears in the viewer list. After they change targets, their recent entry is still available. Left-click a nearby player to target them, or right-click their entry to choose an action. Actions that need the character nearby are available while they are loaded.
+Open `/ptim`. Even after someone changes targets, their name stays in the recent viewer list. Right-click their name and choose **Send Tell**. The message window opens addressed to that player with the cursor ready to type. **Examine** and **Dote** are available while the player is loaded and the actions are enabled.
 
-Open `/ptimconfig` to configure sound alerts and duty settings. To get a Discord DM about a peek, enable forwarding with [CrystalSync for FFXIV](https://github.com/lnjanos/crystalsync) and link your account there.
+## Get an alert when someone targets you
+
+Open `/ptimconfig` to configure sound alerts and duty settings. With [CrystalSync](https://github.com/lnjanos/crystalsync) linked and connected, you can also forward peek alerts to Discord. Reply to the alert to send that player an in-game tell.
 
 ## Install Peeping Tim in Dalamud
 

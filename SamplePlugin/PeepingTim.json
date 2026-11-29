@@ -1,8 +1,8 @@
 {
     "Author": "kcuY",
     "Name": "Peeping Tim",
-    "Punchline": "See who targets you in FFXIV.",
-    "Description": "See which FFXIV players are targeting you or recently had you selected. Right-click a name to send a tell, view an adventurer plate or use /dote.",
+    "Punchline": "See who just targeted you in FFXIV",
+    "Description": "Catch a quick peek and act on it. Right-click a recent viewer to send a tell or open their adventurer plate. If they’re still nearby, you can inspect their gear or give them a /dote.",
     "Tags": [
         "Peeping Tim",
         "kcuy"
